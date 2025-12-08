@@ -1,0 +1,168 @@
+Design a world-class, 2026-level website for an irrigation company called Manase Utilities (Zimbabwe). The site must feel premium, modern, and ultra-clean with smooth animations and mobile-first design.
+
+Brand & Style
+
+Overall vibe: high-tech agriculture + trust + reliability. Lots of white space, rounded cards, soft shadows, subtle glassmorphism in some sections.
+
+Use subtle scroll animations, fade/slide-ins, parallax on hero background, and gentle hover effects on buttons/cards (no crazy motion).
+
+Layout & Sections
+
+Hero Section (Above the Fold)
+
+Full-width hero with background showing lush green crops + irrigation sprinklers + solar panels. If you can’t fetch images, use clear placeholders like: [Hero Image – Smart irrigation + solar].
+
+
+
+Products Section – Irrigation Equipment
+
+Grid of modern cards with icons/images (or placeholders if no images):
+
+Water Pumps
+
+Pipes & Fittings
+
+Filters & Fittings
+
+Drip Irrigation Kits
+
+Sprinklers & Irristands
+
+Centre Pivot & Travelling Booms 
+ add as many more if you can 
+
+Each card: short description + “Enquire” micro-button.
+
+Use placeholders like [Image – Water pump], [Image – Pipes & fittings] etc. if images cannot be auto-generated.
+
+Products Section – Solar & Power Solutions
+
+3–4 feature cards:
+
+Solar Panels
+
+Inverters
+
+Batteries & Backup Systems
+
+Solar Water Pumping Units
+
+Show how they power irrigation systems, farms, homes, and commercial setups.
+
+Services Section
+Use a step-like layout or vertical timeline with icons:
+
+Site Assessment & Technical Advice
+
+Design of Irrigation Systems
+
+Installation of Irrigation Schemes
+
+Technical Sales & Support
+
+Repair & Maintenance of Irrigation Systems
+
+Borehole Survey, Drilling & Installation
+
+Design & Installation of Solar Systems (homes, farms, water pumping units, commercial setups)
+
+Recent Projects – Case Study Cards
+
+Beautiful cards with image/video placeholders, location, and short description.
+
+Each card with a tag like “Pump Installation”, “Greenhouse”, “Solar Drip”, etc.
+
+Projects to include:
+
+Maryland Farm, Trelawney Banket
+
+Project: Supply and fix of a bare shaft centrifugal pump
+
+Media: Photo → [Image Placeholder – Maryland Farm pump]
+
+Henwood Farm, Banket
+
+Project: Supply and fix of a travelling boom irrigator
+
+Media: Photo → [Image Placeholder – Henwood travelling boom]
+
+Highdog Farm, Banket
+
+Project: Greenhouse construction
+
+Media: Photo → [Image Placeholder – Greenhouse]
+
+TaSAFa Farm, Mhangura
+
+Project: Commercial borehole water survey, drilling and installation
+
+Media: Video → [Video Placeholder – TaSAFa borehole project]
+
+Sejacha Mine, Banket
+
+Project: Design, supply and installation of irristand sprinklers for garden irrigation
+
+Media: Video → [Video Placeholder – Sejacha garden sprinklers]
+
+Stenald Farm, Shurugwi
+
+Project: Solar powered drip irrigation system
+
+Media: Photo → [Image Placeholder – Solar drip system]
+
+“Why Choose Manase Utilities” Section
+
+3–4 feature cards: “Expert Farm-Based Advice”, “Zimbabwe-Focused Solutions”, “End-to-End Service: Pump to Panel”, “Fast Support & Maintenance”.
+
+Process Section
+
+4 steps in a horizontal flow with icons:
+
+Book Site Visit
+
+System Design & Quotation
+
+Professional Installation
+
+Training & Ongoing Support
+
+FAQ Section
+
+6–8 common questions about irrigation design, boreholes, solar, maintenance, etc.
+
+Contact & Location Section
+
+Display in a clean card with icons:
+
+Phones: +263 771 035 308 / +263 771 190 117
+
+Emails: sales@manaseutilities.co.zw
+, manaseutilities@gmail.com
+
+Address: 215 Along Harare–Chirundu Highway, Banket Town, Banket
+
+Embed a map or placeholder [Map – Manase Utilities location].
+
+Small contact form: Name, Phone, Email, Farm/Project Location, Message.
+
+Operating Hours Strip
+
+Show clearly:
+
+Mon–Fri: 8:00 – 17:00
+
+Sat: 8:00 – 15:00
+
+Sun: Closed
+
+Chatbot Placeholder
+
+Floating circular button bottom-right: “Ask Our Irrigation Expert”.
+
+When clicked, open a clean chat window placeholder titled “Manase Utilities Virtual Assistant (Coming Soon)”.
+
+Footer
+
+Compact footer with logo, quick links (Home, Products, Services, Projects, Contact), social icons placeholders, and copyright.
+
+Make everything responsive, pixel-perfect, and visually stunning with consistent spacing, typography hierarchy, and smooth micro-animations on hover and scroll.
