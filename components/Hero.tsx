@@ -1,8 +1,18 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { fadeIn, fadeInUp } from "@/lib/animations";
 import { ArrowRight } from "lucide-react";
+
+// Define animation variants locally to avoid conflicts
+const fadeIn = {
+  initial: { opacity: 0 },
+  animate: { opacity: 1 },
+};
+
+const fadeInUp = {
+  initial: { opacity: 0, y: 30 },
+  animate: { opacity: 1, y: 0 },
+};
 
 export default function Hero() {
   return (
@@ -29,20 +39,21 @@ export default function Hero() {
           initial="initial"
           animate="animate"
           variants={fadeIn}
+          transition={{ duration: 0.8, ease: "easeOut" }}
         >
           <motion.div
             className="text-center space-y-6"
             variants={fadeInUp}
             initial="initial"
             animate="animate"
-            transition={{ delay: 0.2 }}
+            transition={{ delay: 0.2, duration: 0.6, ease: "easeOut" }}
           >
             <motion.h1
               className="font-display text-5xl md:text-7xl lg:text-8xl font-900 text-white text-shadow-lg mb-4"
               variants={fadeInUp}
               initial="initial"
               animate="animate"
-              transition={{ delay: 0.3 }}
+              transition={{ delay: 0.3, duration: 0.6, ease: "easeOut" }}
             >
               Manase Utilities
             </motion.h1>
@@ -51,7 +62,7 @@ export default function Hero() {
               variants={fadeInUp}
               initial="initial"
               animate="animate"
-              transition={{ delay: 0.4 }}
+              transition={{ delay: 0.4, duration: 0.6, ease: "easeOut" }}
             >
               Premium Irrigation & Solar Solutions for Zimbabwe
             </motion.p>
@@ -60,7 +71,7 @@ export default function Hero() {
               variants={fadeInUp}
               initial="initial"
               animate="animate"
-              transition={{ delay: 0.5 }}
+              transition={{ delay: 0.5, duration: 0.6, ease: "easeOut" }}
             >
               Expert farm-based advice, end-to-end service from pump to panel
             </motion.p>
@@ -69,7 +80,7 @@ export default function Hero() {
               variants={fadeInUp}
               initial="initial"
               animate="animate"
-              transition={{ delay: 0.6 }}
+              transition={{ delay: 0.6, duration: 0.6, ease: "easeOut" }}
             >
               <a href="#services" className="btn-primary text-white border-secondary hover:bg-secondary/20 flex items-center justify-center gap-2">
                 Explore Our Services
@@ -97,4 +108,3 @@ export default function Hero() {
     </section>
   );
 }
-
