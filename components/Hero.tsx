@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
-// Define animation variants locally to avoid conflicts
 const fadeIn = {
   initial: { opacity: 0 },
   animate: { opacity: 1 },
@@ -17,14 +16,12 @@ const fadeInUp = {
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Parallax Background Layers */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-br from-primary-dark via-primary to-primary-light opacity-90" />
         <div 
           className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\"100\" height=\"100\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cdefs%3E%3Cpattern id=\"grain\" width=\"100\" height=\"100\" patternUnits=\"userSpaceOnUse\"%3E%3Ccircle cx=\"25\" cy=\"25\" r=\"1\" fill=\"%23ffffff\" opacity=\"0.05\"/%3E%3Ccircle cx=\"75\" cy=\"75\" r=\"1\" fill=\"%23ffffff\" opacity=\"0.05\"/%3E%3C/pattern%3E%3C/defs%3E%3Crect width=\"100\" height=\"100\" fill=\"url(%23grain)\"/%3E%3C/svg%3E')] opacity-30"
           style={{ backgroundSize: "200px 200px" }}
         />
-        {/* Placeholder for hero image */}
         <div className="absolute inset-0 flex items-center justify-center">
           <div className="text-center text-white/20 text-6xl font-display">
             [Hero Image – Smart irrigation + solar]
@@ -32,7 +29,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Ornate Border Frame */}
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           className="decorative-frame bg-white/10 backdrop-blur-sm"
@@ -94,7 +90,6 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Scroll Indicator */}
       <motion.div
         className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10"
         initial={{ opacity: 0, y: -20 }}
