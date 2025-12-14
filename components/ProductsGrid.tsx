@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { staggerContainer, staggerItem } from "@/lib/animations";
-import { Droplet, Pipe, Filter, Sprout, Sprinkler, Wind } from "lucide-react";
+import { Droplet, Workflow, Filter, Sprout, Waves, Wind } from "lucide-react";
 
 const irrigationProducts = [
   {
@@ -16,7 +16,7 @@ const irrigationProducts = [
     id: 2,
     name: "Pipes & Fittings",
     description: "Durable piping systems and quality fittings for reliable irrigation networks",
-    icon: Pipe,
+    icon: Workflow,
     placeholder: "[Image – Pipes & fittings]",
   },
   {
@@ -37,7 +37,7 @@ const irrigationProducts = [
     id: 5,
     name: "Sprinklers & Irristands",
     description: "Professional sprinkler systems and irristands for optimal coverage",
-    icon: Sprinkler,
+    icon: Waves,
     placeholder: "[Image – Sprinklers]",
   },
   {

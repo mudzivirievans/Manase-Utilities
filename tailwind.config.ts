@@ -31,8 +31,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["Crimson Pro", "serif"],
-        body: ["IBM Plex Sans", "sans-serif"],
+        display: ["Georgia", "Times New Roman", "serif"],
+        body: ["-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
       },
     },
   },
